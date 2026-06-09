@@ -1,10 +1,9 @@
 # Fashion_Sotore-App
 This app sell mens clothes 
-# MODENO - Men's Fashion Store Flutter App
 
-مشروع Flutter كامل لواجهة متجر ملابس رجالي بتصميم Dark عصري.
 
-## الصفحات
+
+
 - Splash
 - Onboarding
 - Login
